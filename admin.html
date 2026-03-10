@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Jet Kaiwa Admin</title>
+</head>
+
+<body>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-app.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyDWtwmL0ZcCIMuENFOX-6y1MeH36HU912o",
+    authDomain: "jetkaiwa-5bafa.firebaseapp.com",
+    projectId: "jetkaiwa-5bafa",
+    storageBucket: "jetkaiwa-5bafa.firebasestorage.app",
+    messagingSenderId: "692043588951",
+    appId: "1:692043588951:web:3b865b2b19e2f6c2980a12"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+</script>
+<h2>Admin Login</h2>
+
+<input id="email" placeholder="Email">
+<input id="password" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+
+<hr>
+
+<h2>Add Announcement</h2>
+
+<input id="announcement-title" placeholder="Title">
+<textarea id="announcement-content"></textarea>
+<button onclick="addAnnouncement()">Post</button>
+
+<h2>Add Post</h2>
+
+<input id="post-title" placeholder="Title">
+<textarea id="post-content"></textarea>
+<button onclick="addPost()">Post</button>
+
+<script src="firebase-config.js"></script>
+<script src="admin.js"></script>
+
+</body>
+</html>
